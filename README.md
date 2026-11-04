@@ -1,5 +1,9 @@
 # Vitafolio LaTeX engine
 
+[![Markdown Lint](https://github.com/zaccesss/vitafolio-latex/actions/workflows/markdownlint.yml/badge.svg)](https://github.com/zaccesss/vitafolio-latex/actions/workflows/markdownlint.yml)
+[![Release](https://img.shields.io/github/v/release/zaccesss/vitafolio-latex?label=release)](https://github.com/zaccesss/vitafolio-latex/releases/latest)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green.svg)](LICENSE)
+
 Hosts the files [Vitafolio](https://vitafolio.isaacadjei.me) downloads to compile LaTeX CVs in the
 browser. Nothing is compiled on a server: the engine runs as WebAssembly in each visitor's browser,
 which caches the files after the first download.
